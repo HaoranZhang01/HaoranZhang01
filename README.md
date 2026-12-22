@@ -45,8 +45,8 @@ See all three on my [portfolio site](https://haoranzhang01.github.io/HaoranZhang
 
 | Project | What it does | My part | Tools | Link |
 |---|---|---|---|---|
-| **Formula 1 Data Product Dashboard** | Helps a fictional racing-data company choose which product to build next, using race results from 2000 to 2025 | Design Lead in a team of five: screens and charts, market and reliability views, SQL for the top-three share, checks against the official standings | PostgreSQL, Python, Streamlit | [Live dashboard](https://forest-team-10-gridline-motorsports.streamlit.app/) · [Team repo](https://github.com/carolinewales/forest-team-10-dashboard) |
-| **Fraud Risk Scoring** (MSBA Analytics Challenge, teaching case) | Scores bank applications for fraud. Our team's model reached an AUC of 0.864 on 73,852 applications it had never seen, against 0.605 for the bank's current score | Presented the cost of fraud and the final recommendation; tested a challenger model on my own | Python, SQL, scikit-learn | [Case summary](https://haoranzhang01.github.io/HaoranZhang01/#fraud) |
+| **Formula 1 Data Product Dashboard** | Helps a fictional racing-data company choose which product to build next, using race results from 2000 to 2025 | Design Lead in a team of five: screens and charts, market and reliability views, SQL measure for the top-three share, checks against the official standings | PostgreSQL, Python, Streamlit | [Live dashboard](https://forest-team-10-gridline-motorsports.streamlit.app/) · [Team repo](https://github.com/carolinewales/forest-team-10-dashboard) |
+| **Fraud Risk Scoring** (MSBA Analytics Challenge, teaching case) | Scores bank applications for fraud. Our team's model reached an AUC of 0.864 on 73,852 applications it had never seen, against 0.605 for the bank's current score | Presented the cost of fraud and the final recommendation; tested a challenger model on my own | Python (pandas, statsmodels, scikit-learn) | [Case summary](https://haoranzhang01.github.io/HaoranZhang01/#fraud) |
 | **College Scorecard Earnings Analysis** | Explains 58% of the variation in graduates' ten-year earnings across 1,407 four-year schools | Wrote the interpretation and recommendations, including what the model cannot show | Excel, Regression | [Case summary](https://haoranzhang01.github.io/HaoranZhang01/#scorecard) |
 
 The live dashboard can take a minute to wake up.
@@ -60,9 +60,9 @@ The live dashboard can take a minute to wake up.
 
 ## 💼 Experience
 
-### EY (MSBA Practicum)
+### Wake Forest University (Client: EY)
 
-**Graduate Consultant** | *2026.10 – Present*
+**Graduate Consultant, MSBA Practicum** | *2026.10 – Present*
 
 - Work with EY in a five-person team on how financial services organizations can put institutional knowledge to work with AI while keeping high-risk uses controlled.
 
@@ -71,7 +71,7 @@ The live dashboard can take a minute to wake up.
 **AI Data Trainer, promoted to Team Lead** | *2024.12 – 2026.06*
 
 - **Promotion & Leadership:** Promoted from Chinese-English logical annotation to quality inspection within two quarters; rapidly mastered quality control workflows and advanced to annotation data review within six months. Promoted to team leader and provided targeted guidance to new hires.
-- **Model Development:** Developed more than 30 standard models for diverse Chinese-English logical reasoning datasets, building a structured foundation for consistent data processing.
+- **Task Templates:** Developed more than 30 standard task templates for diverse Chinese-English logical reasoning datasets, building a structured foundation for consistent data processing.
 - **Data Annotation:** Annotated English content from professional assessments, including the GMAT.
 - **Content Generation Quality Control:** Developed review checklists and performed quality control for AI-generated e-commerce videos and text scripts.
 
