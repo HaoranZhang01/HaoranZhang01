@@ -2,4 +2,4 @@
 
 This branch contains the static GitHub Pages version of Haoran Zhang's portfolio.
 
-The portfolio highlights data quality, audit, applied statistics, and business commentary, with a featured U.S. College Scorecard team project.
+The portfolio features three team projects: a Formula 1 data product dashboard (PostgreSQL, Streamlit), a fraud risk scoring case, and a U.S. College Scorecard earnings analysis, plus audit and data quality experience.

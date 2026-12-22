@@ -210,3 +210,10 @@ footer a { color: var(--white); }
   html { scroll-behavior: auto; }
   .button { transition: none; }
 }
+
+.project-section.alt { background: #0b2b27; }
+.project-section + .project-section { padding-top: 5rem; }
+.project-intro h2 { font-size: clamp(2.6rem, 4.6vw, 4.8rem); }
+.evidence-grid.single { grid-template-columns: 1fr; }
+.wide-evidence img { height: auto; display: block; }
+.evidence figcaption a { font-weight: 900; border-bottom: 1px solid var(--teal); }
