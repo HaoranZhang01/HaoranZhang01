@@ -55,7 +55,7 @@ The live dashboard can take a minute to wake up.
 
 - **Wake Forest University** | Master of Science in Business Analytics (MSBA) | *2026.07 – 2027.05 (expected)*
   - **Relevant Courses:** Data Management (SQL), Machine Learning, Decision Modeling, Data-Driven Storytelling, Statistical Thinking for Business Decision-Making
-- **Miami University Oxford** | Bachelor in Economics | *2018.08 – 2023.03*
+- **Miami University Oxford** | Bachelor in Economics | *2018.08 – 2023.01*
   - **Relevant Courses:** Intermediate Microeconomic Theory, Economic Data Analysis and Economic Modeling with R, DSGE Models, Strategic Analysis in Economics, Poverty & Income Distribution, Statistical Modeling, Statistics, Calculus.
 
 ## 💼 Experience
